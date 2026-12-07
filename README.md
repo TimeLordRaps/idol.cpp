@@ -180,3 +180,5 @@ python tools/verify_server_reconstruction.py --image assets/gallery/axolotl.webp
 ## Development and evaluation
 
 Run `ctest --test-dir build --output-on-failure` after building. Some tests require additional dependencies or the pinned SDK; a skipped test does not establish a pass. The [development guide](docs/development.md) retains experimental quantization workflows, diagnostics, and reusable-session details. Decoder-specific reports are in [benchmarks](docs/benchmarks.html). Approximate views and latent comparisons are diagnostics, not ground-truth measures of reconstruction quality.
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
